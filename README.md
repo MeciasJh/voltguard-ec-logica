@@ -3,6 +3,7 @@
 - **Nombre del proyecto:** VoltGuard EC (Integración de las 4 Unidades: El impacto de las nuevas tecnologías en la sociedad)
 - **Integrantes:** Jhonathan Hernán Mecías Rosero, Pamela Guerrero Farinango
 - **Fecha:** 13 de diciembre de 2026
+- **Asignatura:** Lógica de Programación
 
 ## Objetivo del sistema
 Desarrollar una solución informática estructurada en Python que permita a los hogares ecuatorianos calcular su proyección de consumo mensual en kilovatios-hora (kWh), estimar el valor de su planilla eléctrica según bandas tarifarias regionales (Tarifa Dignidad vs. tarifa estándar) y detectar riesgos de sobrecarga simultánea en circuitos residenciales de 110V.
