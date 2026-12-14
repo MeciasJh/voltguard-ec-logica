@@ -1,7 +1,7 @@
 # VoltGuard EC: Auditoría de Consumo Eléctrico y Prevención de Sobrecargas Residenciales
 
 - **Nombre del proyecto:** VoltGuard EC (Integración de las 4 Unidades: El impacto de las nuevas tecnologías en la sociedad)
-- **Integrante:** Jhonathan Hernán Mecías Rosero
+- **Integrantes:** Jhonathan Hernán Mecías Rosero, Pamela Guerrero Farinango
 - **Fecha:** 13 de diciembre de 2026
 
 ## Objetivo del sistema
