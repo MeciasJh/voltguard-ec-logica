@@ -4,6 +4,7 @@
 - **Integrantes:** Jhonathan Hernán Mecías Rosero, Pamela Guerrero Farinango
 - **Fecha:** 13 de diciembre de 2026
 - **Asignatura:** Lógica de Programación
+- **Presentación del proyecto (Canva):** [Ver presentación en Canva](https://canva.link/gftod1kddpxlx7t)
 
 ## Objetivo del sistema
 Desarrollar una solución informática estructurada en Python que permita a los hogares ecuatorianos calcular su proyección de consumo mensual en kilovatios-hora (kWh), estimar el valor de su planilla eléctrica según bandas tarifarias regionales (Tarifa Dignidad vs. tarifa estándar) y detectar riesgos de sobrecarga simultánea en circuitos residenciales de 110V.
